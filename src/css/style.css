@@ -1,0 +1,143 @@
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(30, 54%, 90%);
+}
+.recipe {
+  width: 40rem;
+  background-color: hsl(0, 0%, 100%);
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+}
+.omelette-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1.5rem;
+}
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+.description {
+  margin: 1rem 2rem 0rem 2rem;
+}
+.description h1 {
+  margin-bottom: 1rem;
+  font-family: Young Serif;
+  font-weight: 400;
+}
+.description p {
+  font-size: 1rem;
+  font-family: Outfit;
+}
+.time {
+  background-color: hsl(330, 100%, 98%);
+  margin: 2.5rem 3rem 2rem 3rem;
+  height: 10rem;
+  border-radius: 10px;
+}
+.time h3 {
+  color: hsl(332, 51%, 32%);
+  font-size: 1.5rem;
+  margin: 1rem;
+  font-family: Outfit;
+}
+.time ul li {
+  margin: 10px 10px 10px 40px;
+  font-family: Outfit;
+}
+.time ul li::marker {
+  color: hsl(332, 51%, 32%);
+}
+.time ul li span {
+  font-weight: bold;
+}
+.ingredients {
+  margin: 0rem 2rem 1.5rem 2rem;
+  border-bottom: 0.2mm solid hsl(30, 18%, 87%);
+}
+.ingredients h2 {
+  margin-left: 1rem;
+  font-size: 2rem;
+  font-family: Young Serif, sans-serif;
+  font-weight: 400;
+  color: hsl(14, 45%, 36%);
+  margin-bottom: 0.5rem;
+}
+.ingredients ul li {
+  margin: 10px 10px 10px 40px;
+  font-family: Outfit;
+  font-size: 1rem;
+}
+.ingredients ul li::marker {
+  color: hsl(14, 45%, 36%);
+}
+.instructions {
+  margin: 0rem 2rem 0rem 3rem;
+  border-bottom: 0.2mm solid hsl(30, 18%, 87%);
+  margin-bottom: 1.5rem;
+}
+.instructions h2 {
+  font-size: 2rem;
+  font-family: Young Serif, sans-serif;
+  font-weight: 400;
+  color: hsl(14, 45%, 36%);
+  margin-bottom: 0.5rem;
+}
+.instructions ol li {
+  margin: 10px 20px 10px 20px;
+  font-family: Outfit;
+  font-size: 1rem;
+}
+.instructions ol li::marker {
+  color: hsl(14, 45%, 36%);
+}
+.instructions ul li span {
+  font-weight: bold;
+}
+.nutrition {
+  margin: 0rem 2rem 1.5rem 3rem;
+}
+.nutrition h2 {
+  font-size: 2rem;
+  font-family: Young Serif, sans-serif;
+  font-weight: 400;
+  color: hsl(14, 45%, 36%);
+  margin-bottom: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+.nutrition p {
+  font-size: 1rem;
+  font-family: Outfit;
+  margin-bottom: 1rem;
+}
+.table {
+  display: flex;
+  justify-content: space-between;
+}
+
+.table ul {
+  width: 50%; /* garante alinhamento */
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.table ul li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+  font-family: Outfit, sans-serif;
+}
+
+.table .quantity {
+  text-align: right;
+  color: hsl(14, 45%, 36%);
+  font-weight: bold;
+}
+
